@@ -12,19 +12,11 @@ bulk-email-final/
 
 ## HOW TO RUN
 
-### STEP 1 — Bun install karo (backend ke liye)
+### STEP 1 — install Bun for backend (backend ke liye)
 
 ```bash
 # Windows (PowerShell)
 powershell -c "irm bun.sh/install.ps1 | iex"
-
-# macOS / Linux
-curl -fsSL https://bun.sh/install | bash
-```
-
-Verify: `bun --version`
-
----
 
 ### STEP 2 — Backend start karo
 
